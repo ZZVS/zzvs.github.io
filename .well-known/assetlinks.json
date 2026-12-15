@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.banexis.mimas",
+      "sha256_cert_fingerprints": [
+        "D8:79:51:00:7D:D8:7A:71:A5:C6:41:D3:E3:E0:BF:F4:92:E1:03:7D:1E:17:C4:48:A5:BC:42:A0:A4:54:BD:33",
+        "ED:88:A7:28:17:C9:A4:D7:EC:65:E7:63:C0:BB:64:3C:D3:E6:60:8E:18:04:3E:47:85:FD:C9:15:B2:C9:E2:4A",
+        "AD:DC:EB:68:97:9F:5D:8B:34:91:E0:90:BA:1F:65:AB:B2:88:C6:2F:64:33:9B:15:57:DC:7B:47:A1:59:60:F4",
+        "4E:0B:35:9E:D7:C3:C7:8B:43:CD:2D:61:2C:D8:F0:F2:AD:46:85:A2:F5:63:41:B5:12:A9:53:09:DB:06:FF:B3"
+      ]
+    }
+  }
+]
